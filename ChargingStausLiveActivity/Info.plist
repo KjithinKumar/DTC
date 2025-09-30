@@ -9,10 +9,10 @@
 	</dict>
 	<key>NSExtension</key>
 	<dict>
-		<key>NSSupportsLiveActivitiesFrequentUpdates</key>
-		<true/>
 		<key>NSExtensionPointIdentifier</key>
 		<string>com.apple.widgetkit-extension</string>
+		<key>NSSupportsLiveActivitiesFrequentUpdates</key>
+		<true/>
 	</dict>
 </dict>
 </plist>
